@@ -179,7 +179,7 @@ Customers could enter a usable workspace without confronting the entire architec
 
 Multiple kinds of expertise became mutually amplifying. Engineers, product leaders, data practitioners, customers, and designers contributed from different edges of understanding while the work continuously moved those edges. Design gained fluency in a technical domain without pretending to conquer it.
 
-## What This Case Taught Me
+## How expertise moved through the team
 
 Dremio gave precise language to a practice I had followed for years.
 
