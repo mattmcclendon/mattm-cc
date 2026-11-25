@@ -1,0 +1,34 @@
+import type { CollectionEntry } from 'astro:content';
+
+type HomeFeature = {
+	href: string;
+	image: string;
+	imageFit?: 'contain' | 'logo' | 'artwork';
+} & (
+	| { collection: 'caseStudies'; id: CollectionEntry<'caseStudies'>['id'] }
+	| { collection: 'philosophy'; id: CollectionEntry<'philosophy'>['id'] }
+);
+
+export const homeFeatures: HomeFeature[] = [
+	{
+		collection: 'caseStudies',
+		id: 'dremio-enterprise-systems',
+		href: '/case-studies/dremio-enterprise-systems/',
+		image: '/img/home/dremio.svg',
+		imageFit: 'logo',
+	},
+	{
+		collection: 'caseStudies',
+		id: 'autodesk-composing-the-transition',
+		href: '/case-studies/autodesk-composing-the-transition/',
+		image: '/img/home/autodesk.webp',
+		imageFit: 'contain',
+	},
+	{
+		collection: 'philosophy',
+		id: 'designing-the-collaborative-surface',
+		href: '/philosophy/',
+		image: '/img/home/collaborative-surface.jpg',
+		imageFit: 'artwork',
+	},
+];
