@@ -1,6 +1,9 @@
 ---
+import { getCollection } from 'astro:content';
 import PageLayout from '../../components/page-layout.astro';
 import NorthEastArrow from '../../components/icons/north-east-arrow.astro';
+const caseStudies = await getCollection('caseStudies', ({ data }) => !data.draft);
+const caseStudyTitles = new Map(caseStudies.map(study => [`/case-studies/${study.id}/`, study.data.title]));
 const resumeEntries = [
   {
     years: '2026–Present',
@@ -117,7 +120,7 @@ const capabilities = [
 											target={link.href.startsWith('http') ? '_blank' : undefined}
 											rel={link.href.startsWith('http') ? 'noopener noreferrer' : undefined}
 										>
-											{link.label}
+											{caseStudyTitles.get(link.href) ?? link.label}
 										</a>
 									</li>
 								))}
