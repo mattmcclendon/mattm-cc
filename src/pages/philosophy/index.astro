@@ -15,7 +15,7 @@ import SiteFooter from '../../components/site-footer.astro';
 	<main class="philosophy-shell">
 		<section class="philosophy-intro" aria-labelledby="philosophy-title">
 			<h1 id="philosophy-title">Design Philosophy</h1>
-			<p>I approach design as a discipline of composition. Complex problems rarely belong to a single discipline, and the best solutions often emerge through contributions that no individual could have anticipated.</p>
+			<p>I approach design as a discipline of composition. Complex problems rarely belong to a single discipline, and the best solutions often emerge when distinct perspectives inform one another.</p>
 		</section>
 		<article class="paper">
 			<div class="paper-body">
@@ -41,10 +41,9 @@ import SiteFooter from '../../components/site-footer.astro';
 				</p>
 				<p class="philosophy-equation__key">Collaborative Surfaces × Capability Vectors = Productive Contact</p>
 			</div>
-				<h2>Further reading</h2>
-				<p><a href="https://amidthenoise.com/writing/papers/designing-the-collaborative-surface">Designing the Collaborative Surface</a></p>
+				<h2 class="further-reading-heading">Further reading</h2>
+				<p><a href="https://amidthenoise.com/writing/papers/designing-the-collaborative-surface">Designing the Collaborative Surface</a> <em class="publication-note">(published on Amid the Noise)</em></p>
 				<p><em>Composing teams that can produce what no individual could create alone.</em></p>
-				<p>Published on Amid the Noise.</p>
 			</div>
 		</article>
 	</main>
@@ -249,6 +248,16 @@ import SiteFooter from '../../components/site-footer.astro';
 
 	.paper-source p {
 		margin: 0;
+	}
+
+	.paper-body h2.further-reading-heading {
+		margin-bottom: 1.5rem;
+	}
+
+	.paper-body em.publication-note {
+		font-size: 0.82em;
+		color: var(--page-muted);
+		margin-inline-start: 0.35em;
 	}
 
 	@media (max-width: 700px) {
