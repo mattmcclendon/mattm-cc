@@ -23,7 +23,7 @@ const groups = [
 	title="Case Studies"
 	current="case-studies"
 	description="Case studies by Matthew McClendon documenting the reasoning behind complex systems, decisions, and design interventions."
-	intro="Documented reasoning from work in complex systems—what made the problem difficult, how the system changed, and what became possible."
+	intro="Documented reasoning from work in complex systems: what made the problem difficult, how the system changed, and what became possible."
 >
 	<div class="case-study-groups">
 		{groups.map((group) => {
@@ -140,8 +140,8 @@ const groups = [
 		font-size: clamp(1rem, 1.65vw, 1.5rem);
 		font-weight: 500;
 		letter-spacing: -0.035em;
-		line-height: 1;
-		white-space: nowrap;
+		line-height: 1.2;
+		white-space: normal;
 		transition: color 180ms ease;
 	}
 
@@ -165,7 +165,7 @@ const groups = [
 
 	.case-study-list a:hover .case-study-list__title,
 	.case-study-list a:hover .case-study-list__arrow {
-		color: var(--page-accent);
+		color: var(--page-text);
 	}
 
 	.case-study-list a:hover .case-study-list__arrow {
