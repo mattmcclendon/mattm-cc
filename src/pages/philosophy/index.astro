@@ -53,25 +53,25 @@ import SiteFooter from '../../components/site-footer.astro';
 
 <style>
 	.philosophy-shell {
-		width: min(100% - 2rem, 1180px);
+		width: var(--shell-width);
 		margin-inline: auto;
 		padding-block: clamp(4rem, 8vw, 7rem);
 	}
 
 	.philosophy-intro {
-		max-width: 930px;
+		max-width: 760px;
 		padding-bottom: clamp(2rem, 4vw, 3rem);
 	}
 
 	.philosophy-intro h1 {
-		font-size: clamp(2.75rem, 7vw, 6rem);
+		font-size: var(--page-title-size);
 		font-weight: 600;
-		letter-spacing: -0.085em;
-		line-height: 0.9;
+		letter-spacing: -0.055em;
+		line-height: 1.05;
 	}
 
 	.philosophy-intro > p {
-		max-width: 850px;
+		max-width: 760px;
 		margin-top: 1.5rem;
 		font-size: clamp(1.25rem, 2.2vw, 2rem);
 		font-weight: 300;
@@ -127,70 +127,30 @@ import SiteFooter from '../../components/site-footer.astro';
 	}
 
 	.paper {
-		padding-top: clamp(1.5rem, 3vw, 2.5rem);
+		padding-top: 0;
 		border-top: 1px solid var(--page-rule);
 	}
 
-	.paper-header {
-		width: min(100%, 920px);
-		margin-inline: auto;
-		padding-bottom: clamp(3rem, 7vw, 5.5rem);
-	}
-
-	.paper-meta {
-		display: flex;
-		justify-content: flex-start;
-		margin-bottom: clamp(1.5rem, 3vw, 2.5rem);
-		font-size: 0.78rem;
-		font-weight: 600;
-		letter-spacing: 0.1em;
-		line-height: 1;
-		text-transform: uppercase;
-		color: var(--page-muted);
-	}
-
-	.paper-meta p {
-		margin: 0;
-	}
-
-	.paper-header h2 {
-		max-width: 900px;
-		margin: 0;
-		font-size: clamp(1.333rem, 3.333vw, 3rem);
-		font-weight: 500;
-		letter-spacing: -0.075em;
-		line-height: 0.92;
-	}
-
-	.paper-subtitle {
-		max-width: 920px;
-		margin: clamp(1.25rem, 2.5vw, 2rem) 0 0;
-		font-size: clamp(1rem, 1.45vw, 1.25rem);
-		font-weight: 300;
-		letter-spacing: -0.025em;
-		line-height: 1.35;
-		color: var(--page-muted);
-	}
 
 	.paper-body {
 		width: min(100%, 760px);
-		margin: 0 auto;
+		margin: 0;
 	}
 
 	.paper-body :global(h2) {
 		margin: clamp(2rem, 4vw, 3rem) 0 1rem;
-		font-size: clamp(1.333rem, 2.667vw, 2.333rem);
+		font-size: var(--section-title-size);
 		font-weight: 500;
 		letter-spacing: -0.055em;
-		line-height: 1;
+		line-height: 1.2;
 	}
 
 	.paper-body :global(p) {
 		margin: 0 0 1.35rem;
 		font-size: clamp(1.05rem, 1.35vw, 1.18rem);
-		font-weight: 300;
+		font-weight: 400;
 		letter-spacing: -0.01em;
-		line-height: 1.72;
+		line-height: 1.65;
 		color: rgba(248, 247, 244, 0.88);
 	}
 
@@ -223,32 +183,6 @@ import SiteFooter from '../../components/site-footer.astro';
 		color: var(--page-text);
 	}
 
-	.paper-signature {
-		width: min(100%, 760px);
-		margin: clamp(3rem, 6vw, 4.5rem) auto 0;
-	}
-
-	.paper-signature img {
-		display: block;
-		width: 220px;
-		max-width: 54vw;
-		height: auto;
-		opacity: 0.98;
-	}
-
-	.paper-source {
-		width: min(100%, 760px);
-		margin: clamp(3rem, 5vw, 4.5rem) auto 0;
-		padding-top: 2rem;
-		border-top: 1px solid var(--page-rule);
-		font-size: clamp(0.95rem, 1.2vw, 1.05rem);
-		line-height: 1.6;
-		color: var(--page-muted);
-	}
-
-	.paper-source p {
-		margin: 0;
-	}
 
 	.paper-body h2.further-reading-heading {
 		margin-bottom: 1.5rem;
