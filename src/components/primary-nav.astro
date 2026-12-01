@@ -23,7 +23,7 @@ const { current = 'home' } = Astro.props;
 		font-size: clamp(0.78rem, 1vw, 0.9rem);
 		font-weight: 600;
 		letter-spacing: 0.1em;
-		line-height: 1;
+		line-height: 1.4;
 		text-transform: uppercase;
 	}
 
@@ -35,7 +35,9 @@ const { current = 'home' } = Astro.props;
 
 	.primary-nav a:hover,
 	.primary-nav a[aria-current='page'] {
-		color: var(--page-accent);
+		color: var(--page-text);
+		text-decoration: underline;
+		text-underline-offset: 0.35em;
 	}
 
 	@media (max-width: 760px) {
