@@ -4,7 +4,7 @@ import NorthEastArrow from '../../components/icons/north-east-arrow.astro';
 const resumeEntries = [
   {
     years: '2026–Present',
-    title: 'Senior Experience Designer',
+    title: 'Senior Interaction Designer',
     organization: 'Punchcut',
     location: 'Remote',
     text: 'Design enterprise experiences for Fortune 500 clients, translating complex business requirements into clear workflows, systems, and decision-support interfaces while partnering across design, product, and engineering.',
@@ -25,7 +25,7 @@ const resumeEntries = [
     title: 'Principal UX Designer',
     organization: 'Dremio',
     location: 'San Jose, CA',
-    text: 'Led UX strategy and design for a data-intensive analytics platform, building the design function and improving onboarding, adoption, cognitive load, and decision reliability.',
+    text: 'Led UX strategy and a three-person design team for a data-intensive analytics platform. Designed collaborative SQL workflows and reduced AWS onboarding time by 75%.',
     links: [
       { label: 'Decision Clarity Case Study', href: '/case-studies/dremio/' },
       { label: 'Moving the Edge Case Study', href: '/case-studies/dremio-enterprise-systems/' },
@@ -36,7 +36,7 @@ const resumeEntries = [
     title: 'Principal UX Designer',
     organization: 'Automation Anywhere',
     location: 'San Jose, CA',
-    text: 'Designed AI-powered automation workflows, human-in-the-loop systems, explainable interaction models, telemetry, feedback systems, and operational controls for enterprise clients.',
+    text: 'Managed designers while designing human oversight, feedback, exception handling, and operational controls for intelligent automation.',
     links: [
       { label: 'Human-in-the-Loop Case Study', href: '/case-studies/automation-anywhere/' },
     ],
@@ -52,11 +52,11 @@ const resumeEntries = [
     ],
   },
   {
-    years: '2017–2019',
-    title: 'Principal UX Designer',
+    years: '2016–2019',
+    title: 'Principal Product Designer',
     organization: 'CA Technologies',
     location: 'San Jose, CA',
-    text: 'Guided early-stage enterprise and data-driven product teams from concept toward scalable system design, usability, workflow clarity, and long-term product integrity.',
+    text: 'Managed a five-person multidisciplinary design team supporting 12 early-stage ventures, guiding enterprise products from discovery through validation and development.',
     links: [
       { label: 'Precomposing Velocity Case Study', href: '/case-studies/ca-technologies/' },
     ],
@@ -74,6 +74,8 @@ const resumeEntries = [
 ];
 
 const capabilities = [
+  'Design management and talent development',
+  'Meeting facilitation (McKinsey-trained)',
   'AI-assisted product design',
   'Human-in-the-loop workflows',
   'AI explainability and trust design',
@@ -91,8 +93,8 @@ const capabilities = [
 <PageLayout
 	title="Résumé"
 	current="resume"
-	description="Résumé for Matthew McClendon, a senior experience designer, writer, and systems thinker."
-	intro="Senior experience designer focused on complex systems, enterprise workflows, AI-enabled products, and the civic and organizational conditions that shape how people make decisions."
+	description="Résumé for Matthew McClendon, a product design leader specializing in enterprise software, data platforms, and people management."
+	intro="Product design leader focused on enterprise software, data platforms, information architecture, and developing the people who design complex systems."
 >
 	<section class="page-section" aria-labelledby="experience-title">
 		<h2 id="experience-title">Experience</h2>
@@ -157,8 +159,8 @@ const capabilities = [
 
 	.resume-entry {
 		display: grid;
-		grid-template-columns: 8.5rem minmax(0, 1fr);
-		gap: clamp(3.5rem, 5vw, 5rem);
+		grid-template-columns: 7.5rem minmax(0, 1fr);
+		gap: clamp(1rem, 2.5vw, 2rem);
 		padding-block: clamp(2rem, 4vw, 3.25rem);
 		border-top: 1px solid var(--page-rule);
 	}
@@ -176,9 +178,9 @@ const capabilities = [
 		letter-spacing: 0.08em;
 		line-height: 1.25;
 		text-transform: uppercase;
-		padding-left: 2.25rem;
+		padding-left: 0;
 		white-space: nowrap;
-		transform: translateY(7px);
+		padding-top: 0.25rem;
 		color: var(--page-muted);
 	}
 
