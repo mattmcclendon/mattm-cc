@@ -1,6 +1,4 @@
 ---
-import Linkedin from './icons/linkedin.astro';
-import Facebook from './icons/facebook.astro';
 import Github from './icons/github.astro';
 import NorthEastArrow from './icons/north-east-arrow.astro';
 ---
@@ -17,9 +15,7 @@ import NorthEastArrow from './icons/north-east-arrow.astro';
 		</nav>
 
 		<div class="footer-social" aria-label="Social links">
-			<a href="https://www.linkedin.com" aria-label="LinkedIn"><Linkedin /></a>
-			<a href="https://www.facebook.com" aria-label="Facebook"><Facebook /></a>
-			<a href="https://github.com" aria-label="GitHub"><Github /></a>
+			<a href="https://github.com/mattmcclendon" aria-label="GitHub"><Github /></a>
 		</div>
 	</div>
 </footer>
@@ -35,7 +31,7 @@ import NorthEastArrow from './icons/north-east-arrow.astro';
 		font-size: clamp(0.68rem, 0.9vw, 0.78rem);
 		font-weight: 600;
 		letter-spacing: 0.12em;
-		line-height: 1;
+		line-height: 1.45;
 		text-transform: uppercase;
 		color: rgba(248, 247, 244, 0.78);
 	}
@@ -62,6 +58,7 @@ import NorthEastArrow from './icons/north-east-arrow.astro';
 
 	.footer-legal {
 		display: flex;
+		flex-wrap: wrap;
 		align-items: center;
 		gap: 1.25rem;
 		font-size: 0.75rem;
@@ -70,7 +67,7 @@ import NorthEastArrow from './icons/north-east-arrow.astro';
 	.footer-social {
 		display: flex;
 		gap: 1.25rem;
-		margin-top: 60px;
+		margin-top: 1.5rem;
 	}
 
 	.footer-social a {
