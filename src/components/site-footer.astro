@@ -14,9 +14,10 @@ import NorthEastArrow from './icons/north-east-arrow.astro';
 			<a href="#top" class="back-to-top" aria-label="Back to top"><NorthEastArrow /></a>
 		</nav>
 
-		<div class="footer-social" aria-label="Social links">
+		<nav class="footer-social" aria-label="Contact and social links">
+			<a href="mailto:info@amidthenoise.com">Email</a>
 			<a href="https://github.com/mattmcclendon" aria-label="GitHub"><Github /></a>
-		</div>
+		</nav>
 	</div>
 </footer>
 
@@ -66,6 +67,8 @@ import NorthEastArrow from './icons/north-east-arrow.astro';
 
 	.footer-social {
 		display: flex;
+		align-items: center;
+		flex-wrap: wrap;
 		gap: 1.25rem;
 		margin-top: 1.5rem;
 	}
