@@ -1,34 +1,36 @@
 ---
-import { getEntry, render } from 'astro:content';
 import '@fontsource/stix-two-math/400.css';
 import BaseLayout from '../../components/base-layout.astro';
 import SiteHeader from '../../components/site-header.astro';
 import SiteFooter from '../../components/site-footer.astro';
 
-const paper = await getEntry('philosophy', 'designing-the-collaborative-surface');
-
-if (!paper) {
-	throw new Error('The design philosophy paper could not be found.');
-}
-
-const { Content } = await render(paper);
-const wordCount = paper.body.trim().split(/\s+/).length;
-const readingTime = Math.max(1, Math.ceil(wordCount / 240));
 ---
 
 <BaseLayout
-	title="Philosophy | Matthew McClendon"
-	description="Matthew McClendon's design philosophy: composing collaborative surfaces that bring distinct capability vectors into productive contact."
+	title="Design Philosophy | Matthew McClendon"
+	description="Matthew McClendon's philosophy of systems design, developing people, and composing teams."
 >
 	<SiteHeader current="philosophy" />
 
 	<main class="philosophy-shell">
 		<section class="philosophy-intro" aria-labelledby="philosophy-title">
-			<h1 id="philosophy-title">Philosophy</h1>
-			<p>
-				My design philosophy is a theory of composition. I build collaborative surfaces that bring distinct capability vectors into productive contact, establish enough shared language to make those capabilities interoperable, and facilitate their synthesis into outcomes none of us could produce alone.
-			</p>
-
+			<h1 id="philosophy-title">Design Philosophy</h1>
+			<p>I approach design as a discipline of composition. Complex problems rarely belong to a single discipline, and the best solutions often emerge through contributions that no individual could have anticipated.</p>
+		</section>
+		<article class="paper">
+			<div class="paper-body">
+				<h2>Designing systems</h2>
+				<p>My work begins with understanding the underlying system: how information is structured, how decisions are made, and how relationships change over time. The interface is an expression of that understanding.</p>
+				<p>Methods such as Lean UX and Design Thinking are tools, not doctrine. The problem dictates the approach.</p>
+				<h2>Developing people</h2>
+				<p>I enjoy managing people as much as I enjoy designing products.</p>
+				<p>One-on-ones are commitments I protect. I want to understand what designers aspire to become, establish meaningful goals with them, and find opportunities within the work that support their individual growth.</p>
+				<p>I deliberately invite junior designers into senior design reviews and customer conversations. Exposure to the reasoning behind decisions helps prepare people for responsibilities they have not yet assumed.</p>
+				<p>Few things in my career have been as rewarding as watching someone become capable of something they once believed was beyond their reach.</p>
+				<h2>Composing teams</h2>
+				<p>I build teams around complementary capabilities rather than disciplinary titles alone. I establish shared language, encourage constructive disagreement, and create opportunities for people to influence decisions before those decisions become difficult to reverse.</p>
+				<p>My training in meeting facilitation at McKinsey strengthened my ability to guide these conversations and ensure that expertise, evidence, and sound reasoning carry more weight than organizational hierarchy.</p>
+				<p>Good leadership requires knowing when to provide direction and when to give others room to exercise their judgment.</p>
 			<div class="philosophy-equation" aria-label="Collaborative Surfaces multiplied by Capability Vectors equals Productive Contact">
 				<p class="philosophy-equation__formula">
 					<span>CS</span>
@@ -39,38 +41,11 @@ const readingTime = Math.max(1, Math.ceil(wordCount / 240));
 				</p>
 				<p class="philosophy-equation__key">Collaborative Surfaces × Capability Vectors = Productive Contact</p>
 			</div>
-		</section>
-
-		<article class="paper" aria-labelledby="paper-title">
-			<header class="paper-header">
-				<div class="paper-meta">
-					<p>{readingTime} min read</p>
-				</div>
-				<h2 id="paper-title">{paper.data.title}</h2>
-				<p class="paper-subtitle">{paper.data.subtitle}</p>
-			</header>
-
-			<div class="paper-body">
-				<Content />
+				<h2>Further reading</h2>
+				<p><a href="https://amidthenoise.com/writing/papers/designing-the-collaborative-surface">Designing the Collaborative Surface</a></p>
+				<p>Composing teams that can produce what no individual could create alone.</p>
+				<p><a href="https://amidthenoise.com/writing/papers/designing-the-collaborative-surface">Read the full paper at Amid the Noise.</a></p>
 			</div>
-
-			<div class="paper-signature">
-				<img
-					src="/img/mmc-signature-001.png"
-					alt="Matthew McClendon"
-					width="4397"
-					height="1243"
-					loading="lazy"
-					decoding="async"
-				/>
-			</div>
-
-			<footer class="paper-source">
-				<p>
-					Also published as a design paper on{' '}
-					<a href={paper.data.sourceUrl} target="_blank" rel="noopener noreferrer">Amid the Noise</a>.
-				</p>
-			</footer>
 		</article>
 	</main>
 
@@ -86,11 +61,11 @@ const readingTime = Math.max(1, Math.ceil(wordCount / 240));
 
 	.philosophy-intro {
 		max-width: 930px;
-		padding-bottom: clamp(4.5rem, 9vw, 8rem);
+		padding-bottom: clamp(2rem, 4vw, 3rem);
 	}
 
 	.philosophy-intro h1 {
-		font-size: clamp(4rem, 10vw, 8rem);
+		font-size: clamp(2.75rem, 7vw, 6rem);
 		font-weight: 600;
 		letter-spacing: -0.085em;
 		line-height: 0.9;
@@ -111,7 +86,7 @@ const readingTime = Math.max(1, Math.ceil(wordCount / 240));
 		flex-direction: column;
 		align-items: flex-start;
 		gap: 1.25rem;
-		margin-top: clamp(3rem, 7vw, 6rem);
+		margin-top: clamp(2rem, 4vw, 3rem);
 		padding-top: clamp(2rem, 4vw, 3rem);
 		border-top: 1px solid var(--page-rule);
 	}
@@ -123,7 +98,7 @@ const readingTime = Math.max(1, Math.ceil(wordCount / 240));
 	.philosophy-equation__formula {
 		max-width: 100%;
 		font-family: 'STIX Two Math', serif;
-		font-size: clamp(1.35rem, 3.35vw, 3rem);
+		font-size: clamp(1.35rem, 2.5vw, 2rem);
 		font-weight: 400;
 		letter-spacing: -0.015em;
 		line-height: 1;
@@ -149,11 +124,11 @@ const readingTime = Math.max(1, Math.ceil(wordCount / 240));
 		letter-spacing: -0.015em;
 		line-height: 1.45;
 		color: var(--page-muted);
-		white-space: nowrap;
+		white-space: normal;
 	}
 
 	.paper {
-		padding-top: clamp(3rem, 6vw, 5rem);
+		padding-top: clamp(1.5rem, 3vw, 2.5rem);
 		border-top: 1px solid var(--page-rule);
 	}
 
@@ -204,7 +179,7 @@ const readingTime = Math.max(1, Math.ceil(wordCount / 240));
 	}
 
 	.paper-body :global(h2) {
-		margin: clamp(4rem, 8vw, 7rem) 0 1.5rem;
+		margin: clamp(2rem, 4vw, 3rem) 0 1rem;
 		font-size: clamp(1.333rem, 2.667vw, 2.333rem);
 		font-weight: 500;
 		letter-spacing: -0.055em;
