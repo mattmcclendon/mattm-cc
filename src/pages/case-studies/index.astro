@@ -36,13 +36,10 @@ const groups = [
 						<p>{group.description}</p>
 					</header>
 
-					<ol class="case-study-list">
-						{groupStudies.map((study, index) => (
+					<ul class="case-study-list" role="list">
+						{groupStudies.map((study) => (
 							<li>
 								<a href={`/case-studies/${study.id}/`}>
-									<span class="case-study-list__number" aria-hidden="true">
-										{String(index + 1).padStart(2, '0')}
-									</span>
 									<span class="case-study-list__body">
 										<span class="case-study-list__meta">
 											{study.data.shortTitle} · {study.data.company} · {study.data.timeframe}
@@ -54,7 +51,7 @@ const groups = [
 								</a>
 							</li>
 						))}
-					</ol>
+					</ul>
 				</section>
 			);
 		})}
@@ -107,7 +104,7 @@ const groups = [
 	.case-study-list a {
 		position: relative;
 		display: grid;
-		grid-template-columns: 3.5rem minmax(0, 1fr);
+		grid-template-columns: minmax(0, 1fr);
 		gap: clamp(1rem, 3vw, 2.25rem);
 		align-items: start;
 		padding-block: clamp(1.75rem, 4vw, 3rem);
@@ -116,7 +113,6 @@ const groups = [
 		text-decoration: none;
 	}
 
-	.case-study-list__number,
 	.case-study-list__meta {
 		font-size: 0.7rem;
 		font-weight: 600;
@@ -126,9 +122,6 @@ const groups = [
 		color: var(--page-muted);
 	}
 
-	.case-study-list__number {
-		padding-top: 0.2rem;
-	}
 
 	.case-study-list__body {
 		display: grid;
@@ -178,9 +171,6 @@ const groups = [
 			gap: 1rem;
 		}
 
-		.case-study-list a {
-			grid-template-columns: 2rem minmax(0, 1fr);
-		}
 
 		.case-study-list__title {
 			white-space: normal;
