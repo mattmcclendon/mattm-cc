@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 import PageLayout from '../../components/page-layout.astro';
 import NorthEastArrow from '../../components/icons/north-east-arrow.astro';
-const caseStudies = await getCollection('caseStudies', ({ data }) => !data.draft);
+const caseStudies = await getCollection('caseStudies', ({ data }) => !data.draft && !data.unlisted);
 const caseStudyTitles = new Map(caseStudies.map(study => [`/case-studies/${study.id}/`, study.data.title]));
 const resumeEntries = [
   {

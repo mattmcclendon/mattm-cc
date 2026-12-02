@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 import PageLayout from '../../components/page-layout.astro';
 
-const studies = (await getCollection('caseStudies', ({ data }) => !data.draft))
+const studies = (await getCollection('caseStudies', ({ data }) => !data.draft && !data.unlisted))
 	.sort((a, b) => a.data.order - b.data.order);
 
 const groups = [

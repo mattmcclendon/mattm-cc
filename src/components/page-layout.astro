@@ -11,6 +11,7 @@ interface Props {
 	description?: string;
 	current?: 'home' | 'chronology' | 'resume' | 'philosophy' | 'case-studies' | 'about';
 	variant?: 'standard' | 'legal' | 'case-study';
+	noindex?: boolean;
 }
 
 const {
@@ -20,6 +21,7 @@ const {
 	description = intro,
 	current = 'home',
 	variant = 'standard',
+	noindex = false,
 } = Astro.props;
 
 const documentTitle = `${title} | mattm.cc`;
@@ -30,6 +32,7 @@ const documentTitle = `${title} | mattm.cc`;
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1" />
 	<meta name="generator" content={Astro.generator} />
+	{noindex && <meta name="robots" content="noindex" />}
 	<SeoHead title={documentTitle} description={description} />
 	<link rel="stylesheet" href="https://use.typekit.net/bma7jnq.css" />
 	</head>

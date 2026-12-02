@@ -18,6 +18,7 @@ const caseStudies = defineCollection({
 		order: z.number(),
 		tags: z.array(z.string()).default([]),
 		draft: z.boolean().default(false),
+		unlisted: z.boolean().default(false),
 		heroImage: z.string().optional(),
 		heroAlt: z.string().optional(),
 	}),
