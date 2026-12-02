@@ -1,7 +1,7 @@
 ---
 title: "Which contract terms apply?"
 shortTitle: Contract Management
-description: "An expired agreement could still appear active, leaving Deal Operations at risk of looking up the wrong terms for a royalty calculation. I redesigned the workflow to distinguish agreement status from version status and show when each version’s terms applied."
+description: "An expired agreement could appear active. I redesigned Audible’s contract workflows to show which version governed and when its terms applied."
 company: Audible via Punchcut
 role: Senior Interaction Designer
 timeframe: July–December 2026
