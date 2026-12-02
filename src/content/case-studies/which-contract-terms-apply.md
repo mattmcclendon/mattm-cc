@@ -1,7 +1,7 @@
 ---
 title: "Which contract terms apply?"
 shortTitle: Contract Management
-description: "How I designed Audible’s contract lifecycle workflows so Deal Operations could identify the governing version, see pending changes, and trace terms back to their effective dates."
+description: "An expired agreement could still appear active, leaving Deal Operations at risk of looking up the wrong terms for a royalty calculation. I redesigned the workflow to distinguish agreement status from version status and show when each version’s terms applied."
 company: Audible via Punchcut
 role: Senior Interaction Designer
 timeframe: July–December 2026
@@ -9,7 +9,6 @@ group: selected-work
 order: 0
 tags:
   - Contract lifecycle
-unlisted: true
 ---
 
 ## The Problem
@@ -26,7 +25,7 @@ The distinction matters even when approval is settled. An agreement approved tod
 
 <div class="case-study-table">
 <table aria-label="Illustrative contract status matrix">
-  <caption>V3 can be pending approval while V2 still governs. V4 can remain the current record after the agreement expires.</caption>
+  <caption>V3 can be pending approval while V2 still governs. V4 can remain current after expiration. Record termination captures when an agreement ends early, even if it had no fixed end date.</caption>
   <thead>
     <tr><th scope="col">Agreement status</th><th scope="col">Current version</th><th scope="col">Pending work</th></tr>
   </thead>
@@ -39,21 +38,21 @@ The distinction matters even when approval is settled. An agreement approved tod
 </table>
 </div>
 
-A fixed end date can establish expiration. If an agreement ends early, an operator records the termination and its effective date. That date establishes when the agreement ended even if it had no fixed end date.
+A fixed end date can establish expiration. For early termination, the operator records the date on which the termination took effect.
 
 ## Choosing the Entry Point
 
 I first explored separate columns for current and draft versions. The two-column layout made both easy to find when a draft existed. It also reserved space for pending work on every row.
 
 <figure class="case-study-figure case-study-figure--compact">
-  <img src="/img/case-studies/which-contract-terms-apply/separate-version-columns.svg" width="680" height="199" loading="lazy" alt="A comparison table with separate current- and draft-version columns for North Street and River House.">
+  <img src="/img/case-studies/which-contract-terms-apply/separate-version-columns.svg" width="680" height="206" loading="lazy" alt="A comparison table with separate current- and draft-version columns for North Street and River House.">
   <figcaption>In the two-column layout, River House has an empty draft cell.</figcaption>
 </figure>
 
 I adapted a colleague’s list design to use a single **Versions** field. The current record kept a consistent place in the row. When another version was pending approval, its number and status appeared alongside it. An operator checking the current terms could open V2. Someone tracking the proposed change could find V3 from the same row.
 
 <figure class="case-study-figure case-study-figure--compact">
-  <img src="/img/case-studies/which-contract-terms-apply/combined-versions-field.svg" width="640" height="235" loading="lazy" alt="A comparison table with one Versions field per agreement and details shown only where there is pending work.">
+  <img src="/img/case-studies/which-contract-terms-apply/combined-versions-field.svg" width="680" height="206" loading="lazy" alt="A comparison table with one Versions field per agreement and details shown only where there is pending work.">
   <figcaption>North Street shows V2 as current and V3 as pending approval in one field.</figcaption>
 </figure>
 
@@ -81,10 +80,10 @@ I also made **Record termination** a separate action so operators could record a
 Suppose an amendment takes effect on **July 1**. In August, an operator investigating a June sale needs to find the terms that were in effect in June. The current record is a reasonable place to start. From there, the operator needs a way to inspect the earlier version and see the period it covered.
 
 <figure class="case-study-figure case-study-figure--compact">
-  <img src="/img/case-studies/which-contract-terms-apply/effective-terms-timeline.svg" width="680" height="224" loading="lazy" alt="Timeline with V1 from January 1 through June and V2 beginning July 1.">
-  <figcaption>V1 covers June. The July 1 amendment introduces V2 before the August inquiry.</figcaption>
+  <img src="/img/case-studies/which-contract-terms-apply/effective-terms-timeline.svg" width="680" height="244" loading="lazy" alt="Timeline showing that the June sale date returns V1, while the August processing date returns V2 after the July 1 amendment.">
+  <figcaption>The June sale date points to V1. The August processing date points to V2, which took effect July 1.</figcaption>
 </figure>
 
 When I shared the contract analysis and mid-fidelity workflows with Product and Engineering, the version model brought a business rule into focus. For a June sale processed in August, a lookup by **sale date** returns V1. A lookup by **processing date** returns V2. Both lookups return the terms in effect on the date supplied. The royalty calculation still needs a rule for which date to use.
 
-Product took ownership of defining that rule. The proposed workflow gave Deal Operations a way to inspect either version and see when its terms applied, so a reviewer could explain why a June sale pointed to different terms depending on the date used.
+Product took ownership of defining that rule. The proposed workflow gave Deal Operations a way to inspect either version and see when its terms applied, so a reviewer could explain why a June sale pointed to different terms depending on the date used. That gives Deal Operations a traceable basis for reviewing a calculation and gives Product and Engineering a shared model for deciding which date should govern.

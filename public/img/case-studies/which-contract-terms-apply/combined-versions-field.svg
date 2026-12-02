@@ -1,1 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 235"><title>Agreement versions</title><rect rx="8" width="640" height="235" fill="#f2f4f6"/><rect x="16" y="16" width="608" height="203" rx="8" fill="#F7F8FA" stroke="#c7ced6"/><text x="36" y="54" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#223044">Agreement</text><text x="236" y="54" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#223044">Versions</text><path d="M16 75H624 M16 147H624" stroke="#c7ced6"/><text x="36" y="119" font-family="Arial,sans-serif" font-size="20" font-weight="400" fill="#223044">North Street</text><text x="236" y="119" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#223044">V2 · Current</text><rect x="377" y="90" width="231" height="40" rx="20" fill="#dcecf8"/><text x="492.5" text-anchor="middle" y="117" font-family="Arial,sans-serif" font-size="20" font-weight="400" fill="#223044">V3 · Pending approval</text><text x="36" y="191" font-family="Arial,sans-serif" font-size="20" font-weight="400" fill="#223044">River House</text><text x="236" y="191" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#223044">V3 · Current</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 206">
+  <title>Agreement list with one Versions field</title>
+  <rect width="680" height="206" rx="8" fill="#f2f4f6"/>
+  <rect x="16" y="16" width="648" height="174" rx="8" fill="#f7f8fa" stroke="#c7ced6"/>
+  <path d="M16 67H664 M16 129H664" stroke="#c7ced6"/>
+  <g font-family="Arial, sans-serif" font-size="22" fill="#223044">
+    <g font-weight="700">
+      <text x="36" y="49">Agreement</text>
+      <text x="242" y="49">Versions</text>
+    </g>
+    <text x="36" y="107" font-weight="400">North Street</text>
+    <text x="242" y="107" font-weight="700">V2 · Current</text>
+    <text x="410" y="107" font-weight="400">V3 · Pending approval</text>
+    <text x="36" y="168" font-weight="400">River House</text>
+    <text x="242" y="168" font-weight="700">V3 · Current</text>
+  </g>
+</svg>

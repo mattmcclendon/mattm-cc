@@ -19,16 +19,16 @@ export const homeFeatures: HomeFeature[] = [
 	},
 	{
 		collection: 'caseStudies',
+		id: 'which-contract-terms-apply',
+		href: '/case-studies/which-contract-terms-apply/',
+		image: '/img/home/audible-logo.png',
+		imageFit: 'logo',
+	},
+	{
+		collection: 'caseStudies',
 		id: 'autodesk-composing-the-transition',
 		href: '/case-studies/autodesk-composing-the-transition/',
 		image: '/img/home/autodesk.webp',
 		imageFit: 'contain',
-	},
-	{
-		collection: 'philosophy',
-		id: 'designing-the-collaborative-surface',
-		href: '/philosophy/',
-		image: '/img/home/collaborative-surface.jpg',
-		imageFit: 'artwork',
 	},
 ];
