@@ -45,14 +45,14 @@ A fixed end date can establish expiration. If an agreement ends early, an operat
 
 I first explored separate columns for current and draft versions. The two-column layout made both easy to find when a draft existed. It also reserved space for pending work on every row.
 
-<figure class="case-study-figure">
+<figure class="case-study-figure case-study-figure--compact">
   <img src="/img/case-studies/which-contract-terms-apply/separate-version-columns.svg" width="680" height="199" loading="lazy" alt="A comparison table with separate current- and draft-version columns for North Street and River House.">
   <figcaption>In the two-column layout, River House has an empty draft cell.</figcaption>
 </figure>
 
 I adapted a colleague’s list design to use a single **Versions** field. The current record kept a consistent place in the row. When another version was pending approval, its number and status appeared alongside it. An operator checking the current terms could open V2. Someone tracking the proposed change could find V3 from the same row.
 
-<figure class="case-study-figure">
+<figure class="case-study-figure case-study-figure--compact">
   <img src="/img/case-studies/which-contract-terms-apply/combined-versions-field.svg" width="640" height="235" loading="lazy" alt="A comparison table with one Versions field per agreement and details shown only where there is pending work.">
   <figcaption>North Street shows V2 as current and V3 as pending approval in one field.</figcaption>
 </figure>
@@ -80,7 +80,7 @@ I also made **Record termination** a separate action so operators could record a
 
 Suppose an amendment takes effect on **July 1**. In August, an operator investigating a June sale needs to find the terms that were in effect in June. The current record is a reasonable place to start. From there, the operator needs a way to inspect the earlier version and see the period it covered.
 
-<figure class="case-study-figure">
+<figure class="case-study-figure case-study-figure--compact">
   <img src="/img/case-studies/which-contract-terms-apply/effective-terms-timeline.svg" width="680" height="224" loading="lazy" alt="Timeline with V1 from January 1 through June and V2 beginning July 1.">
   <figcaption>V1 covers June. The July 1 amendment introduces V2 before the August inquiry.</figcaption>
 </figure>
