@@ -10,7 +10,7 @@ const features = await Promise.all(homeFeatures.map(async (feature) => {
 		throw new Error(`Homepage feature must reference published content: ${feature.id}`);
 	}
 
-	return { ...feature, title: entry.data.title, description: entry.data.description };
+	return { ...feature, title: entry.data.title, description: feature.description ?? entry.data.description };
 }));
 ---
 
