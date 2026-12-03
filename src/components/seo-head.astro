@@ -22,6 +22,16 @@ const canonicalUrl = new URL(canonical ?? Astro.url.pathname, site);
 const imageUrl = new URL(image, site);
 ---
 
+<!-- Google Tag Manager -->
+<script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-PFDHRB3K"></script>
+<script is:inline>
+	window.dataLayer = window.dataLayer || [];
+	function gtag() {
+		dataLayer.push(arguments);
+	}
+	gtag('js', new Date());
+</script>
+
 <title>{title}</title>
 <meta name="description" content={description} />
 <meta name="author" content="Matthew McClendon" />
